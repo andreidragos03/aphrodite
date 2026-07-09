@@ -1,6 +1,6 @@
 # Aphrodite — Salon & Barbershop Management CRM
 
-A full-stack CRM for beauty salons and barber shops: appointments with online booking, clients, employees and schedules, services, products, expenses and earnings, accounting reports — with Google Calendar sync and SMS/email notifications.
+<p align="justify">A full-stack CRM for beauty salons and barber shops: appointments with online booking, clients, employees and schedules, services, products, expenses and earnings, accounting reports — with Google Calendar sync and SMS/email notifications.</p>
 
 ## Features
 
